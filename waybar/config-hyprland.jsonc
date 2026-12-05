@@ -1,0 +1,16 @@
+// -*- mode: jsonc -*-
+// Hyprland variant: inherits everything from config.jsonc, swaps sway modules.
+{
+    "include": ["~/.config/waybar/config.jsonc"],
+    "modules-left": [
+        "custom/power",
+        "hyprland/workspaces",
+        "hyprland/submap"
+    ],
+    "modules-center": [
+        "hyprland/window"
+    ],
+    "hyprland/submap": {
+        "format": "<span style=\"italic\">{}</span>"
+    }
+}
